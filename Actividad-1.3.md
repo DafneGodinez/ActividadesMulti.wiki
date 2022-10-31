@@ -17,3 +17,29 @@ Ejecutar el código de muestra ("Procesadores multiples en accion") con 3, 6, 9,
 ### Gráfica resultante:
 
 
+## Código:
+
+Librerías a usar
+```C
+#include <stdio.h> 
+#include "omp.h"
+```
+Definimos el número de threads
+```C 
+#define NUM_THREADS 3 
+```
+Paralelizamos el proceso con pragma parallel 
+```C 
+
+#pragma omp parallel 
+{
+    
+    int ID = omp_get_thread_num();
+    printf("Procesadores(%d)", ID);
+    printf("Multiples(%d)", ID);
+    printf("en acción(%d) --- \n", ID);
+
+}
+```
+
+
