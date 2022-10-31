@@ -22,7 +22,17 @@ void main(){
    omp_set_num_threads(NUM_THREADS);
    const double startTime = omp_get_wtime();
    t1 = omp_get_wtime();
-   #pragma omp parallel
+```
+```C
+    for (i=0, pi=0.0;i<nthreads;i++){
+       pi+=sum[i]*paso;
+   }
+
+```
+Paralelizamos el proceso para calcular la suma
+
+```C
+ #pragma omp parallel
    {
        int i, id, nthrds;
        double x;
@@ -35,19 +45,13 @@ void main(){
            sum[id]+=4.0/(1.0+x*x);
        }
    }
- 
-   for (i=0, pi=0.0;i<nthreads;i++){
-       pi+=sum[i]*paso;
-   }
+```
+
+Calculamos el tiempo que se tardó la ejecución con threads
+
+```C
        t2 = omp_get_wtime();
        tiempo =t2-t1;
        printf("pi = (%lf)\n", pi);
        printf("tomo (%lf) segundos \n", tiempo);
- 
- 
-}
-
-```
-
-```C
 ```
