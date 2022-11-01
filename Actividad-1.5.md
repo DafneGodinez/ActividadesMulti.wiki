@@ -8,3 +8,5 @@ Desarrollar los programas necesarios para medir:
 
 3. La operación matemática(exponencial, potencia, trigonométrica, etc.) más lenta en comparación con la suma.
 
+
+
