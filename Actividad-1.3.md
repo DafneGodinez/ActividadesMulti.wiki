@@ -67,4 +67,8 @@ Paralelizamos el proceso con pragma parallel
 }
 ```
 
+## Conclusiones
+
+Por los resultados obtenidos en las gráficas para cada una de las distintas pruebas, si bien, no se observa una fluctuación drástica en quién era el thread que atendía primero, se puede observar que siempre existía un cambio, esto sucede debido a qué thread es el que está disponible primero para atender la solicitud. En las 15 veces que se repetían las corridas del código, no pasó por todos los threads como el primero en atender, normalmente oscilaba entre los threads 1 y 2. 
+
 
