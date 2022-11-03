@@ -57,20 +57,109 @@ Es más rápido en la RAM
 Es más rápido en la caché
 
 ### 3) La operación matemática más lenta 
-- Euler 
+
 - Exponencial 
+
+![imagen](https://user-images.githubusercontent.com/100607631/199833289-3327dbe6-8f9c-456f-9973-3617a598e52a.png)
+
 - Seno 
+
+![imagen](https://user-images.githubusercontent.com/100607631/199833471-b68ed4fb-0217-453d-8fc8-654748c2f616.png)
+
 - Coseno
+
+![imagen](https://user-images.githubusercontent.com/100607631/199833588-4829f393-a107-4b16-a132-8ef7f82dcda4.png)
+
 - Tangente 
-- Raiz Cuadrada
+
+![imagen](https://user-images.githubusercontent.com/100607631/199833658-52c48ca8-2cef-4f45-bac4-07d5907a80c5.png)
+
+- ArcTangente
+
+![imagen](https://user-images.githubusercontent.com/100607631/199833755-70641317-e537-4d68-9a01-1f70b81e627b.png)
+
 - Potencia
 
+![imagen](https://user-images.githubusercontent.com/100607631/199833848-d6dd4578-21cb-4359-89f4-3194df01264a.png)
 
+La operación más lenta entre euler y las antes presentadas, sigue siendo euler y luego la función de seno
 
 ## Código 
 
-### euler_array.c
+### euler.c
+```C
 
+```
+
+### euler_array.c
+```C
+#include <stdio.h>
+#include <omp.h>
+#include <math.h>
+#define NUM_THREADS 6
+
+double iteracion(long N);
+
+int main(){
+
+    omp_set_num_threads(NUM_THREADS);
+
+    double t1,t2; 
+    double e1,e2,e3,e4,e5,e6;
+
+    t1 = omp_get_wtime();
+
+    #pragma omp parallel
+    {    
+     #pragma omp sections
+    {
+       #pragma omp section
+         e1 = (double)iteracion(50000);
+       #pragma omp section
+         e2 = (double)iteracion(50000);
+       #pragma omp section
+         e3 = (double)iteracion(50000);
+       #pragma omp section
+         e4 = (double)iteracion(50000);
+       #pragma omp section
+         e5 = (double)iteracion(50000);
+       #pragma omp section
+         e6 = (double)iteracion(50000);
+    }
+}   
+    t2 = omp_get_wtime();
+
+    printf("e1: %f\n",e1);
+    printf("e2: %f\n",e2);
+    printf("e3: %f\n",e3);
+    printf("e4: %f\n",e4);
+    printf("e5: %f\n",e5);
+    printf("e6: %f\n",e6);
+
+    printf("tomo (%f) segundos\n",(t2-t1));
+    
+    return (0);
+    
+}
+double iteracion(long N){
+
+    printf("Numero de pasos:%ld Atendido por thread:%d\n", N, omp_get_thread_num());
+
+    double h,ab;
+    double t[N],w[N];
+    double w0=0.5,a=0,b=2;
+    int i;
+
+    h=(b-a)/N;
+    w[0] = w0;
+    t[0] = a;
+    for(i=0;i<N;i++){
+        t[i]=a+(h*i);
+        w[i]=w[i-1]+h*(1+t[i-1]*t[i-1]-w[i-1]);
+    }
+    return w[N-1];
+}
+```
 
 ### suma.c
 ```C
@@ -91,7 +180,7 @@ int main(){
 }
 
 ```
-### Suma paralelizada
+### suma_threads.c
 ```C
 #include <stdio.h>
 #include <omp.h>
@@ -131,6 +220,11 @@ void main(){
 ```
 
 ## Conclusiones
+
+Podemos observar que en el primer inciso la memoria caché es un poco más lenta, en el segundo inciso la memoria caché es la que tiene un mejor tiempo, mejor que el de las otras memorias; este debería ser el comportamiento de la caché delante de las otras memorias, mientras más pequeña la memoria caché sea, mejor rendimiento tendrá en comparación a las otras.
+
+Por otra parte, vemos que el programa de euler es el que contiene las operaciones matemáticas más lentas, tiene un tiempo un poco mayor a las otras, las demás operaciones oscilan más o menos en el mismo rango de tiempo, la segunda operación más lenta es la de la función seno
+
 
 
 
