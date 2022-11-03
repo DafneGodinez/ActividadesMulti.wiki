@@ -2,11 +2,19 @@
 
 ## Introducción 
 
+La programación multihilo es la que se basa en paralelismo de tal manera que se realizan distintas tareas en el mismo proceso.
+Son distintos hilos los que actúan como mini procesos, que se crean para que realicen mismas operaciones o diferentes tareas. Es una clase de paralelismo que nos permite dividir el trabajo y optimizar procesos.
+
+Una ventaja principal del multihilo es que permite escribir programas que sean eficientes ya que esto permite que se utilice el tiempo de inactividad que normalmente ocurre en los  programas.
+
+
 ## Desarrollo 
 
 Usando el programa del área bajo la curva, determine el número de threads óptimo para el cálculo de la solución con el mayor número de puntos que permita la arquitectura de su procesador. 
 
-Debe mostrar una gráfica que permita observar como determinó su resultado y la selección de número de threads en cada prueba. 
+Mostrar una gráfica que permita observar como determinó su resultado y la selección de número de threads en cada prueba. 
+
+Como primer paso para esta actividad, usamos el código para determinar la curva, pero sin usar hilos. Este código lo utilizamos para determinar el número máximo de pasos que podríamos usar. En este caso, el número máximo fue de 1*10⁹, este número ahora se utilizará para el segundo programa, que calcula el área bajo la curva, pero ahora paralelizado, se le indica cuántos threads usar. Este programa se corrió de 10 en 10 threads así hasta llegar a 100 threads, de igual manera se midió el tiempo que le tomaba en cada corrida ejecutar el programa con más número de threads
 
 
 ## Código
