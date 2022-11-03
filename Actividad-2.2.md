@@ -8,7 +8,12 @@ El método de box blur, también conocido como filtro de caja linear, usualmente
 
 El objetivo de esta práctica es realizar el efecto de desenfoque y de rotación en el eje x para una imagen bmp de tal forma que se generen 20 archivos .bmp que nos permitan realizar un gif. Las primeras 10 imágenes serán la imagen en escala de grises y con 10 distintas escalas de desenfoque en la rotación original, las siguientes 10 serán la imagen en escala de grises, pero con la rotación en x invertida. Para todo este proceso se hará uso de threads para paralelizar las tareas.
 
+## Desarrollo 
 
+Se tomó como referencia el código para desenfocar una imagen de la siguiente fuente: https://github.com/CharlieV1lla/Multiprocesadores/tree/master/Efecto%20Blurring
+
+Se crearon 2 métodos, uno llamado blurring que es el que hace el efecto de desenfoque y el otro llamado blurring_inv que también hace el efecto de desenfoque pero con la imagen invertida en el eje x, estos 2 métodos contienen la metodología del programa para desenfocar y son mandados a llamar desde el main con diferente parámetro que representa el desenfoque, para que después en un parallel sections cada sección genere su propio archivo de salida
+Todas las pruebas fueron realizadas con 10 threads. 
 
 
 Usando dos diferentes imágenes (<700 pixeles por lado y >2000 pixeles por lado) realizar el efecto de desenfoque y rotación de la imagen. 
