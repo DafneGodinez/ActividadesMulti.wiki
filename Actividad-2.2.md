@@ -126,7 +126,7 @@ int main(){
  return 0;
 }
 ```
-Método para desenfocar la imagen original
+Método para desenfocar la imagen original y convertirla a grises 
 ```C
 void blurring(char outputImageName[], int sizeM){
  FILE *image, *outputImage, *lecturas;
@@ -246,6 +246,8 @@ void blurring(char outputImageName[], int sizeM){
  printf("Tiempo= %f\n", endTime-startTime);
 }
 ```
+
+Método para desenfocar la imagen original, convertirla a grises e invertirla en el eje x 
 
 ```C
 ```
