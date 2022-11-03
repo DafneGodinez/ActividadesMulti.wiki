@@ -1,4 +1,8 @@
-## Actividad 1.5
+# Actividad 1.5
+
+## Introducción 
+
+## Desarrollo 
 
 Desarrollar los programas necesarios para medir:
 
@@ -7,6 +11,12 @@ Desarrollar los programas necesarios para medir:
 2. Velocidad de lecto-escritura del disco duro de su equipo mediante threads en comparación con la cache
 
 3. La operación matemática(exponencial, potencia, trigonométrica, etc.) más lenta en comparación con la suma.
+
+## Resultados
+
+## Código 
+
+## Conclusiones
 
 
 
