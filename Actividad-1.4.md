@@ -22,12 +22,6 @@ Después de hacer la tabla correspondiente con el número de threads y el tiempo
 
 ![imagen](https://user-images.githubusercontent.com/100607631/199806729-480d6b11-2f8e-4f4f-9da2-49fb39f710bd.png)
 
-## Conclusiones
-
-Se puede observar que efectivamente, al principio, cuando se usan menos threads, el tiempo aumenta, y aunque hay un momento en donde el tiempo ya varía en lo mínimo, también hay oscilaciones que indican que con más threads tardan un poco más. Esto se puede deber a los diferentes procesos que la computadora esté realizando en el momento en que se corre el programa. Pero denotan que la corrida tarda milisegundos de más, aunque haya más threads. 
-Podemos ver que alrededor de los 100 threads en adelante los tiempos comienzan a ser similares, las variaciones son mínimas, aunque sí hay pequeños picos.
-
-
 ## Código
 
 ```C
@@ -78,3 +72,8 @@ Calculamos el tiempo que se tardó la ejecución con threads
        printf("pi = (%lf)\n", pi);
        printf("tomo (%lf) segundos \n", tiempo);
 ```
+
+## Conclusiones
+
+Se puede observar que efectivamente, al principio, cuando se usan menos threads, el tiempo aumenta, y aunque hay un momento en donde el tiempo ya varía en lo mínimo, también hay oscilaciones que indican que con más threads tardan un poco más. Esto se puede deber a los diferentes procesos que la computadora esté realizando en el momento en que se corre el programa. Pero denotan que la corrida tarda milisegundos de más, aunque haya más threads. 
+Podemos ver que alrededor de los 100 threads en adelante los tiempos comienzan a ser similares, las variaciones son mínimas, aunque sí hay pequeños picos.
