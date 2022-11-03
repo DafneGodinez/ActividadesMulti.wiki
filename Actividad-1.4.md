@@ -20,6 +20,8 @@ Como primer paso para esta actividad, usamos el código para determinar la curva
 
 Después de hacer la tabla correspondiente con el número de threads y el tiempo que tardaron, se generó una gráfica para observar el comportamiento del tiempo, quedando de la siguiente manera:
 
+![imagen](https://user-images.githubusercontent.com/100607631/199806729-480d6b11-2f8e-4f4f-9da2-49fb39f710bd.png)
+
 Se puede observar que efectivamente, al principio, cuando se usan menos threads, el tiempo aumenta, y aunque hay un momento en donde el tiempo ya varía en lo mínimo, también hay oscilaciones que indican que con más threads tardan un poco más. Esto se puede deber a los diferentes procesos que la computadora esté realizando en el momento en que se corre el programa. Pero denotan que la corrida tarda milisegundos de más, aunque haya más threads. 
 Podemos ver que alrededor de los 100 threads en adelante los tiempos comienzan a ser similares, las variaciones son mínimas, aunque sí hay pequeños picos.
 
