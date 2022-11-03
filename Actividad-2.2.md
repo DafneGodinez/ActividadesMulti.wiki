@@ -73,7 +73,7 @@ https://media.giphy.com/media/n8Y9zenyuDvsHEq9ou/giphy.gif
 
 ## Código
 
-Paralelizado de los archivos de salida generados
+Se paraleliza el proceso de los 20 archivos de salida 
 
 ```C
 int main(){
@@ -81,6 +81,7 @@ int main(){
    {
        #pragma omp sections
        {
+//archivos con la imagen desenfocada original, van del nivel de desenfoque 3 al 21
        #pragma omp section
            blurring("blurred1_sample.bmp", 3);
        #pragma omp section
@@ -101,6 +102,7 @@ int main(){
            blurring("blurred9_sample.bmp", 19);
        #pragma omp section
            blurring("blurredI0_sample.bmp", 21);
+//archivos con la imagen desenfocada e invertida en el eje x, va del nivel de desenfoque 3 al 21, solo que en el sentido invertido, de mayor a menor desenfoque
        #pragma omp section
            blurring_inv("blurred_inv1_sample.bmp", 21);  
        #pragma omp section
@@ -247,9 +249,128 @@ void blurring(char outputImageName[], int sizeM){
 }
 ```
 
-Método para desenfocar la imagen original, convertirla a grises e invertirla en el eje x 
+Método para desenfocar la imagen original, convertirla a grises e invertirla en el eje x. Donde sizeM se pasa como el parámetro que indica el tamaño de la matriz que se usará para el nivel de desenfoque
 
 ```C
+void blurring_inv(char outputImageName[], int sizeM){
+ FILE *image, *outputImage, *lecturas;
+ image = fopen("sample.bmp","rb");                 //Imagen original a transformar
+ outputImage = fopen(outputImageName,"wb");      //Imagen transformada
+ long ancho;
+ long alto;
+ unsigned char r, g, b;    //Pixel
+ unsigned char* ptr;
+ 
+ unsigned char xx[54];
+ long cuenta = 0, anchoR = 0, altoR = 0, anchoM = 0, altoM = 0;
+ long sum;
+ int iR, jR;
+ for(int i = 0; i < 54; i++) {
+   xx[i] = fgetc(image);
+   fputc(xx[i], outputImage);      //Copia cabecera a nueva imagen
+ }
+ ancho = (long)xx[20]*65536 + (long)xx[19]*256 + (long)xx[18];
+ alto = (long)xx[24]*65536 + (long)xx[23]*256 + (long)xx[22];
+ printf("largo img %li\n",alto);
+ printf("ancho img %li\n",ancho);
+ 
+ ptr = (unsigned char*)malloc(alto*ancho*3* sizeof(unsigned char));
+ omp_set_num_threads(NUM_THREADS);
+  
+ unsigned char foto[alto][ancho], fotoB[alto][ancho];
+ unsigned char pixel;
+    for(int i = 0; i < alto; i++){
+     for(int j = 0; j < ancho; j++){
+       b = fgetc(image);
+       g = fgetc(image);
+       r = fgetc(image);
+ 
+       pixel = 0.21*r + 0.72*g + 0.07*b;
+       foto[i][j] = pixel;
+       fotoB[i][j] = pixel;
+     }
+   }
+ 
+   anchoR = ancho/sizeM;
+   altoR = alto/sizeM;
+   anchoM = ancho%sizeM;
+   altoM = alto%sizeM;
+ 
+   int inicioX,inicioY,cierreX,cierreY,ladoX,ladoY;
+
+   for(int i = alto; i > 0; i--){
+     //iR=i*sizeM;
+     for(int j = ancho; j > 0; j--){
+       //jR=j*sizeM;
+       if(i < sizeM){
+         inicioX = alto;
+         cierreX = 0;
+         ladoX = i+sizeM;
+       } else if(i >= alto-sizeM){
+         inicioX = i+sizeM;
+         cierreX = 0;
+         ladoX = alto-i+sizeM;
+       }else{
+         inicioX = i-sizeM;
+         cierreX = i+sizeM;
+         ladoX = sizeM*2+1;
+       }
+  
+       if(j < sizeM){
+         inicioY = ancho;
+         cierreY = j+sizeM;
+         ladoY = j+sizeM;
+       }else if(j >= ancho-sizeM){
+         inicioY = j-sizeM;
+         cierreY = ancho;
+         ladoY = ancho-j+sizeM;
+       }else{
+         inicioY = j-sizeM;
+         cierreY = j+sizeM;
+         ladoY = sizeM*2+1;
+       }
+       sum = 0;
+       for(int x = inicioX; x < cierreX; x++){
+         for(int y = inicioY; y < cierreY; y++){
+           sum += foto[x][y];
+         }
+       }
+       sum = sum/(ladoX*ladoY);
+       fotoB[i][j] = sum;
+     }
+   }
+ 
+ //asignacion a imagen
+ cuenta = 0;
+ 
+ for(int i = 0; i<alto ; i++){
+   for(int j = 0; j<ancho; j++){
+//aquí se hace la inversión de la imagen
+     ptr[cuenta] = fotoB[i][ancho-j]; //b
+     ptr[cuenta+1] = fotoB[i][ancho-j]; //g
+     ptr[cuenta+2] = fotoB[i][ancho-j]; //r
+     cuenta++;
+   }
+ }      
+              
+ // Convierte la imagen a escala de grises
+ const double startTime = omp_get_wtime();
+ #pragma omp parallel
+ {
+   #pragma omp for schedule(dynamic)
+   for (int i = 0; i < alto*ancho; ++i) {
+     fputc(ptr[i], outputImage);
+     fputc(ptr[i+1], outputImage);
+     fputc(ptr[i+2], outputImage);
+   }
+ }
+ 
+ const double endTime = omp_get_wtime();
+ free(ptr);
+ fclose(image);
+ fclose(outputImage);
+ printf("Tiempo para imagen invertida = %f\n", endTime-startTime);
+}
 ```
 ## Conclusiones
 
