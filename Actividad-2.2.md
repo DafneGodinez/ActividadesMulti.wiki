@@ -25,6 +25,46 @@ Todas las pruebas fueron realizadas con 10 threads.
 
 ## Resultados
 
+### Imagen 1 Original (1180x600)
+
+![imagen](https://user-images.githubusercontent.com/100607631/199782509-29500ab3-5453-4d3d-a8bc-57d1810facd7.png)
+
+### Imagen 1 Invertida 
+
+![imagen](https://user-images.githubusercontent.com/100607631/199782808-afc400c0-f931-4ac5-9c86-f715213837c5.png)
+
+Tiempo total en generar las 20 imágenes: 8.563 seg
+
+### Imagen 2 Original (1080x624)
+
+![imagen](https://user-images.githubusercontent.com/100607631/199783617-94eee0f1-31ac-4f98-8bda-a32d8ece8341.png)
+
+### Imagen 2 Invertida 
+
+![imagen](https://user-images.githubusercontent.com/100607631/199783769-d25b5c12-7703-48dd-b5cc-2efb14a64262.png)
+
+Tiempo total en generar las 20 imágenes: 8.615 seg
+
+### Imagen 3 Original (2000x1333)
+
+![imagen](https://user-images.githubusercontent.com/100607631/199784230-1570c628-6c83-45cd-bef4-2212faab2dd5.png)
+
+### Imagen 3 Invertida 
+
+![imagen](https://user-images.githubusercontent.com/100607631/199784422-12e55a0a-80eb-4548-907d-6a68fce85e71.png)
+
+Tiempo total en generar las 20 imágenes: 32.989 seg
+
+### Imagen 4 Original 
+
+![imagen](https://user-images.githubusercontent.com/100607631/199784939-fa2ca203-5fe9-48b2-967a-7b3db2023c9a.png)
+
+### Imagen 4 Invertida 
+
+![imagen](https://user-images.githubusercontent.com/100607631/199785316-1bb4302a-2247-4ba2-ae27-c73bea1aef08.png)
+
+Tiempo total en generar las 20 imágenes: 11.607
+
 ### Gifs
 
 https://media.giphy.com/media/HpqCZjwll4Xv1OUuW3/giphy.gif
