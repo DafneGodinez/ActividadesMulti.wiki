@@ -24,6 +24,8 @@ Usando dos diferentes imágenes (<700 pixeles por lado y >2000 pixeles por lado)
 
 3. Al menos 20 imágenes dentro de cada .gif.
 
+## Resultados
+
 ## Código:
 
 Paralelizado de los archivos de salida generados
