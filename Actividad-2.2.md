@@ -67,9 +67,9 @@ Tiempo total en generar las 20 imágenes: 11.607
 
 ### Gifs
 
-https://media.giphy.com/media/HpqCZjwll4Xv1OUuW3/giphy.gif
+![dogs](https://user-images.githubusercontent.com/100607631/199837203-f8cb9a83-857d-41cc-be49-c0257434d490.gif)
 
-https://media.giphy.com/media/n8Y9zenyuDvsHEq9ou/giphy.gif
+
 
 ## Código
 
