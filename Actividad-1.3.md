@@ -42,7 +42,7 @@ Para cada caso se ejecutó el código 15 veces y se observó cuál thread era el
 
 ![Captura desde 2022-10-31 10-59-42](https://user-images.githubusercontent.com/100607631/199308463-40d19a0e-1a1b-47c8-b820-21586a8b075b.png)
 
-## Código:
+## Código
 
 Librerías a usar
 ```C
