@@ -1,4 +1,15 @@
-## Actividad 2.2
+# Actividad 2.2
+
+## Introducción:
+
+Las imágenes en formato BMP (bitmap, mapa de bits) el formato es propiedad de Microsoft y se utiliza en el sistema operativo Windows, para guardar sus imágenes digitales. Este sistema de archivo puede guardar imágenes de 24 bits (millones de colores), 8 bits (256 colores) y menos. Su uso más común es generar imágenes de poco peso y no se aconseja utilizarlo en imágenes recién captadas, sino en imágenes una vez reducidas a los 24 bits.
+
+El método de box blur, también conocido como filtro de caja linear, usualmente se ocupa para aproximar un enfoque Gaussiano, se utiliza para implementarse en imágenes y se obtiene mediante el promedio de los píxeles vecinos de cada píxel en la imagen, dándole así un valor nuevo.
+
+El objetivo de esta práctica es realizar el efecto de desenfoque y de rotación en el eje x para una imagen bmp de tal forma que se generen 20 archivos .bmp que nos permitan realizar un gif. Las primeras 10 imágenes serán la imagen en escala de grises y con 10 distintas escalas de desenfoque en la rotación original, las siguientes 10 serán la imagen en escala de grises, pero con la rotación en x invertida. Para todo este proceso se hará uso de threads para paralelizar las tareas.
+
+
+
 
 Usando dos diferentes imágenes (<700 pixeles por lado y >2000 pixeles por lado) realizar el efecto de desenfoque y rotación de la imagen. 
 
