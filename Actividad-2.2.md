@@ -211,4 +211,9 @@ void blurring(char outputImageName[], int sizeM){
 ```
 ## Conclusiones
 
+Se puede observar que las imágenes hicieron el desenfoque deseado, y se hace el degradado conforme se aumenta el valor de la matriz, en las primeras 10 imágenes, para las siguientes imágenes se hace el mismo desenfoque, con los mismos valores, pero ahora la imagen está reflejada en el eje x.
+
+La imagen que más tardó fue la 3era, podríamos suponer que es debido a que la imagen es más minuciosa y tiene más detalles que las demás y debido a que repite el proceso 20 veces, tarda más frente a las demás imágenes, aún cuando todas comparten el mismo número de threads.
+
+
 
