@@ -16,6 +16,13 @@ Mostrar una gráfica que permita observar como determinó su resultado y la sele
 
 Como primer paso para esta actividad, usamos el código para determinar la curva, pero sin usar hilos. Este código lo utilizamos para determinar el número máximo de pasos que podríamos usar. En este caso, el número máximo fue de 1*10⁹, este número ahora se utilizará para el segundo programa, que calcula el área bajo la curva, pero ahora paralelizado, se le indica cuántos threads usar. Este programa se corrió de 10 en 10 threads así hasta llegar a 100 threads, de igual manera se midió el tiempo que le tomaba en cada corrida ejecutar el programa con más número de threads
 
+## Resultados
+
+Después de hacer la tabla correspondiente con el número de threads y el tiempo que tardaron, se generó una gráfica para observar el comportamiento del tiempo, quedando de la siguiente manera:
+
+Se puede observar que efectivamente, al principio, cuando se usan menos threads, el tiempo aumenta, y aunque hay un momento en donde el tiempo ya varía en lo mínimo, también hay oscilaciones que indican que con más threads tardan un poco más. Esto se puede deber a los diferentes procesos que la computadora esté realizando en el momento en que se corre el programa. Pero denotan que la corrida tarda milisegundos de más, aunque haya más threads. 
+Podemos ver que alrededor de los 100 threads en adelante los tiempos comienzan a ser similares, las variaciones son mínimas, aunque sí hay pequeños picos.
+
 
 ## Código
 
