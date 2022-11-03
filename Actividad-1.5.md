@@ -88,7 +88,69 @@ La operación más lenta entre euler y las antes presentadas, sigue siendo euler
 
 ### euler.c
 ```C
+#include <stdio.h>
+#include <omp.h>
+#include <math.h>
+#define NUM_THREADS 4
 
+//trabaja en disco duro
+
+   FILE *fptr;
+   FILE *fptr1;
+   FILE *fptr2;
+   FILE *fptr3;
+   FILE *fptr4;
+   FILE *fptr5;
+void iteracion(long N,FILE *x);
+
+double sum [NUM_THREADS], result;
+
+int main()
+{  
+  
+  omp_set_num_threads(NUM_THREADS);
+
+
+   fptr=fopen("Euler_n_0.txt","w");
+   fptr1=fopen("Euler_n_1.txt","w");
+   fptr2=fopen("Euler_n_2.txt","w");
+   fptr3=fopen("Euler_n_3.txt","w");
+
+ double t1 = omp_get_wtime();
+ 
+   #pragma omp parallel
+{   
+   
+     #pragma omp sections
+    {
+       #pragma omp section
+         (void)iteracion(250000,fptr);
+       #pragma omp section
+         (void)iteracion(250000,fptr1);
+       #pragma omp section
+         (void)iteracion(250000,fptr2);
+       #pragma omp section
+         (void)iteracion(250000,fptr3);
+   }
+}  
+  double t2 = omp_get_wtime();
+  printf("tomo (%lf) segundos\n",(t2-t1));
+   fclose(fptr);
+   fclose(fptr1);
+   fclose(fptr2);
+   fclose(fptr3);
+
+   return (0);}
+void iteracion(long N, FILE *x)
+{
+      int i;
+
+      for(i=0;i<N;i++){
+        
+          result = sum[i]* (1/N);
+         } 
+         printf("Resultado: %lf", result);
+         }
 ```
 
 ### euler_array.c
