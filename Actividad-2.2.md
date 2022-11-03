@@ -55,7 +55,7 @@ Tiempo total en generar las 20 imágenes: 8.615 seg
 
 Tiempo total en generar las 20 imágenes: 32.989 seg
 
-### Imagen 4 Original 
+### Imagen 4 Original (1080x858)
 
 ![imagen](https://user-images.githubusercontent.com/100607631/199784939-fa2ca203-5fe9-48b2-967a-7b3db2023c9a.png)
 
