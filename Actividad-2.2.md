@@ -10,12 +10,6 @@ El objetivo de esta práctica es realizar el efecto de desenfoque y de rotación
 
 ## Desarrollo 
 
-Se tomó como referencia el código para desenfocar una imagen de la siguiente fuente: https://github.com/CharlieV1lla/Multiprocesadores/tree/master/Efecto%20Blurring
-
-Se crearon 2 métodos, uno llamado blurring que es el que hace el efecto de desenfoque y el otro llamado blurring_inv que también hace el efecto de desenfoque pero con la imagen invertida en el eje x, estos 2 métodos contienen la metodología del programa para desenfocar y son mandados a llamar desde el main con diferente parámetro que representa el desenfoque, para que después en un parallel sections cada sección genere su propio archivo de salida
-Todas las pruebas fueron realizadas con 10 threads. 
-
-
 Usando dos diferentes imágenes (<700 pixeles por lado y >2000 pixeles por lado) realizar el efecto de desenfoque y rotación de la imagen. 
 
 1. Debe de paralelizar la tarea y compara el tiempo de ejecución con respecto a la tarea realizada sin el uso de threads. 
@@ -24,9 +18,20 @@ Usando dos diferentes imágenes (<700 pixeles por lado y >2000 pixeles por lado)
 
 3. Al menos 20 imágenes dentro de cada .gif.
 
+Se tomó como referencia el código para desenfocar una imagen de la siguiente fuente: https://github.com/CharlieV1lla/Multiprocesadores/tree/master/Efecto%20Blurring
+
+Se crearon 2 métodos, uno llamado blurring que es el que hace el efecto de desenfoque y el otro llamado blurring_inv que también hace el efecto de desenfoque pero con la imagen invertida en el eje x, estos 2 métodos contienen la metodología del programa para desenfocar y son mandados a llamar desde el main con diferente parámetro que representa el desenfoque, para que después en un parallel sections cada sección genere su propio archivo de salida
+Todas las pruebas fueron realizadas con 10 threads. 
+
 ## Resultados
 
-## Código:
+### Gifs
+
+https://media.giphy.com/media/HpqCZjwll4Xv1OUuW3/giphy.gif
+
+https://media.giphy.com/media/n8Y9zenyuDvsHEq9ou/giphy.gif
+
+## Código
 
 Paralelizado de los archivos de salida generados
 
@@ -204,9 +209,6 @@ void blurring(char outputImageName[], int sizeM){
 
 ```C
 ```
+## Conclusiones
 
-Gifs:
 
-https://media.giphy.com/media/HpqCZjwll4Xv1OUuW3/giphy.gif
-
-https://media.giphy.com/media/n8Y9zenyuDvsHEq9ou/giphy.gif
