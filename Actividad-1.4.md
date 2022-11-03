@@ -1,6 +1,6 @@
 # Actividad 1.4
 
-## Introcucción 
+## Introducción 
 
 ## Desarrollo 
 
