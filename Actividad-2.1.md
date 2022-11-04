@@ -19,7 +19,25 @@ Como evidencia de la actividad deberá entregar un reporte de los detalles de su
 
 ## Código 
 
+Método que hace el cambio a escala en grises 
 
+```C
+```
+
+Método que hace la rotación en X 
+
+```C
+```
+
+Método que hace la rotación en Y
+
+```C
+```
+
+Método principal
+
+```C
+```
 
 ## Conclusiones
 
