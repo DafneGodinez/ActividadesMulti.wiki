@@ -19,6 +19,8 @@ Como evidencia de la actividad deberá entregar un reporte de los detalles de su
 
 ## Código 
 
+
+
 ## Conclusiones
 
 Al cambiar la imagen a escala de grises, vemos que se mantiene la imagen y solo cambia la escala de colores, pero vemos que cuando se paraleliza, la imagen se comienza a distorsionar, y se observa que a mayor número de threads, mayor distorsión se ve, esto se debe al orden en que van atendiendo los threads conforme se van ejecutando, así que no siempre se tomaría como opción, pues la imagen no se leería de la mejor manera.
