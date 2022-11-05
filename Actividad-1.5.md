@@ -87,6 +87,11 @@ La operación más lenta entre euler y las antes presentadas, sigue siendo euler
 ## Código 
 
 ### euler.c
+
+Este código usa el método de euler para resolver una ecuación y genera 5 archivos txt con los registros. El código ya está paralelizado
+
+Este mismo código es el que se uso para probar las demás funciones, como la de seno, coseno, tangente, etc.
+
 ```C
 #include <stdio.h>
 #include <omp.h>
@@ -153,6 +158,7 @@ void iteracion(long N, FILE *x)
          }
 ```
 
+Usamos el método de euler pero ahora usando arreglos, de igual manera paralelizado, pero no genera archivos con los resultados, los muestra
 ### euler_array.c
 ```C
 #include <stdio.h>
@@ -223,6 +229,8 @@ double iteracion(long N){
 }
 ```
 
+Código para calcular pi usando sumas, el código es sin paralelismo
+
 ### suma.c
 ```C
 #include <stdio.h>
@@ -242,6 +250,9 @@ int main(){
 }
 
 ```
+
+Código para calcular pi mediante sumas, pero ya haciendo uso del paralelismo
+
 ### suma_threads.c
 ```C
 #include <stdio.h>
