@@ -32,13 +32,34 @@ Este comando contiene distintas herramientas, entre ellas el compilador de C
 
 ![imagen](https://user-images.githubusercontent.com/100607631/200647214-a72db2a9-8b86-45be-80c3-48542aa9a4d1.png)
 
+5. Después de haber instalado estas herramientas, ahora clonaremos el repositorio donde están los códigos de las actividades y así ejecutarlas en la VM
 
 ## ACTIVIDAD 1.3 
 
+Actividad en computadora: 
+
+Actividad en el servidor en la nube:
+
 ## ACTIVIDAD 1.4 
+
+Actividad en computadora: 
+
+Actividad en el servidor en la nube:
 
 ## ACTIVIDAD 1.5 
 
+Actividad en computadora: 
+
+Actividad en el servidor en la nube:
+
 ## ACTIVIDAD 2.1 
 
+Actividad en computadora: 
+
+Actividad en el servidor en la nube:
+
 ## ACTIVIDAD 2.2 
+
+Actividad en computadora: 
+
+Actividad en el servidor en la nube:
