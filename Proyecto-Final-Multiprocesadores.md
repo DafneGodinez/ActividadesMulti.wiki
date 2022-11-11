@@ -12,7 +12,15 @@ En el servidor creado desarrolle todas las actividades que se realizaron durante
 2. Llenar el formulario con los datos que pide, como el país, aceptar los términos y condiciones, tipo de cuenta, nombre y dirección, y el tipo de pago registrando una tarjeta de crédito/débito 
 3. Después creamos una nueva instancia de VM, seleccionamos las características que le queramos dar a nuestra VM 
 - Para mi caso, la máquina tiene el SO Centos8 y tiene 20 GB de disco de arranque
-4. Como siguiente paso tenemos que instalar gcc en la VM para poder correr los códigos, también instalaremos el editor nano para poder hacer los cambios en algunos códigos 
+4. Para poder acceder a la máquina virtual tenemos que hacerlo a través de SSH, como se muestra en la imagen:
+
+![imagen](https://user-images.githubusercontent.com/100607631/201408130-ec177392-4fcd-43be-9966-ca6b16b04b35.png)
+
+![imagen](https://user-images.githubusercontent.com/100607631/201408190-3c611376-f7aa-4e99-ad52-1134112e4af6.png)
+
+![imagen](https://user-images.githubusercontent.com/100607631/201408233-bb2c34ed-14c9-4ae3-9555-68eb8be11e99.png)
+
+5. Como siguiente paso tenemos que instalar gcc en la VM para poder correr los códigos, también instalaremos el editor nano para poder hacer los cambios en algunos códigos 
 
 - Para instalar gcc usamos el comando:
  ``sudo dnf group install "Development Tools"``
