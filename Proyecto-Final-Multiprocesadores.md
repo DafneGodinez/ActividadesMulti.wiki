@@ -48,6 +48,7 @@ Este comando contiene distintas herramientas, entre ellas el compilador de C
 
 En la computadora: 
 
+
 En el servidor:
 
 ### Con 6 threads 
