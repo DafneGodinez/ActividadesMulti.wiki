@@ -44,9 +44,41 @@ Este comando contiene distintas herramientas, entre ellas el compilador de C
 
 ## ACTIVIDAD 1.3 
 
-Actividad en computadora: 
+### Con 3 threads 
 
-Actividad en el servidor en la nube:
+En la computadora: 
+
+En el servidor:
+
+### Con 6 threads 
+
+En la computadora: 
+
+En el servidor:
+
+### Con 9 threads 
+
+En la computadora: 
+
+En el servidor:
+
+### Con 12 threads 
+
+En la computadora: 
+
+En el servidor:
+
+### Con 15 threads 
+
+En la computadora: 
+
+En el servidor:
+
+### Con 18 threads 
+
+En la computadora: 
+
+En el servidor:
 
 ## ACTIVIDAD 1.4 
 
