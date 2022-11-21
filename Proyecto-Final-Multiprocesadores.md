@@ -42,44 +42,60 @@ Este comando contiene distintas herramientas, entre ellas el compilador de C
 
 5. Después de haber instalado estas herramientas, ahora clonaremos el repositorio donde están los códigos de las actividades y así ejecutarlas en la VM
 
-## ACTIVIDAD 1.3 
+## ACTIVIDAD 1.3
+ 
+### Objetivo
+
+Ejecutar el código de muestra ("Procesadores multiples en accion") con 3, 6, 9, 12, 15 y 18 threads. Para cada caso, ejecute el programa al menos 15 veces. 
 
 ### Con 3 threads 
 
-En la computadora: 
+![imagen](https://user-images.githubusercontent.com/100607631/203144170-f39a3021-15a2-4e68-a1a2-82ba9083f640.png)
 
+Comparación de aleatoriedad en el primer hilo que atiende:
 
-En el servidor:
+![imagen](https://user-images.githubusercontent.com/100607631/203149153-8214fda8-1e89-4c8d-8380-bd1504d15d80.png)
 
 ### Con 6 threads 
 
-En la computadora: 
+![imagen](https://user-images.githubusercontent.com/100607631/203144251-9a124603-305b-4217-96ca-a5c0de89c5df.png)
 
-En el servidor:
+Comparación de aleatoriedad en el primer hilo que atiende:
+
+![imagen](https://user-images.githubusercontent.com/100607631/203149325-fc40d835-b580-461a-bbe4-e21bb3095226.png)
+
 
 ### Con 9 threads 
 
-En la computadora: 
+![imagen](https://user-images.githubusercontent.com/100607631/203144329-ea4dba44-6042-426c-aa65-71a825aefc34.png)
 
-En el servidor:
+Comparación de aleatoriedad en el primer hilo que atiende:
+
+![imagen](https://user-images.githubusercontent.com/100607631/203149498-4a1268e0-590c-492d-bf11-d55f3c2c37d1.png)
 
 ### Con 12 threads 
 
-En la computadora: 
+![imagen](https://user-images.githubusercontent.com/100607631/203144439-602a8858-ad51-4d3a-988a-f5759b3c1831.png)
 
-En el servidor:
+Comparación de aleatoriedad en el primer hilo que atiende:
+
+![imagen](https://user-images.githubusercontent.com/100607631/203149594-372efa55-b3b2-49cd-987b-4f069c34a3ad.png)
 
 ### Con 15 threads 
 
-En la computadora: 
+![imagen](https://user-images.githubusercontent.com/100607631/203144504-b7bf03e8-32e1-4041-a84c-a75b67ef7e13.png)
 
-En el servidor:
+Comparación de aleatoriedad en el primer hilo que atiende:
+
+![imagen](https://user-images.githubusercontent.com/100607631/203149692-d4ab9ed9-a65c-4788-bad6-47ff7bc567a4.png)
 
 ### Con 18 threads 
 
-En la computadora: 
+![imagen](https://user-images.githubusercontent.com/100607631/203144580-33b4ea8a-b844-4f77-9757-6292e914097e.png)
 
-En el servidor:
+Comparación de aleatoriedad en el primer hilo que atiende:
+
+![imagen](https://user-images.githubusercontent.com/100607631/203149822-be7f1a6e-538a-48aa-a817-021b5745d0c7.png)
 
 ## ACTIVIDAD 1.4 
 
