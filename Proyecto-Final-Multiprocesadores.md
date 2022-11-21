@@ -99,9 +99,11 @@ Comparación de aleatoriedad en el primer hilo que atiende:
 
 ## ACTIVIDAD 1.4 
 
-Actividad en computadora: 
+### Objetivo 
 
-Actividad en el servidor en la nube:
+Usando el programa del área bajo la curva, determinar el número de threads óptimo para el cálculo de la solución con el mayor número de puntos que permita la arquitectura de su procesador. Mostrar una gráfica que permita observar cómo determinó su resultado y la selección de número de threads en cada prueba. 
+
+
 
 ## ACTIVIDAD 1.5 
 
