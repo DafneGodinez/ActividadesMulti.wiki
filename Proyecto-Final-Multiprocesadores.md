@@ -194,6 +194,12 @@ De esta manera podemos ir revisando uno a uno los archivos
 
 ## ACTIVIDAD 2.2 
 
+### Objetivo
+
+Usando dos diferentes imágenes realizar el efecto de desenfoque y rotación de la imagen, paralelizar la tarea. Como resultado del proceso, debe generar 2 archivos .gif con los archivos generados
+
+Para esta actividad el número de threads empleados fue de 10, tanto en la PC como en la VM
+
 En la PC:
 
 ![imagen](https://user-images.githubusercontent.com/100607631/203288938-9549b800-1461-422f-9d29-1b430a7947e2.png)
@@ -213,4 +219,23 @@ A continuación se muestra la tabla que compara los tiempos de ejecución en 2 i
 En la primera imagen podemos observar que la PC tiene mejores tiempo de ejecución que la VM, por poco, pero se observa una diferencia consoderable. 
 
 Por otro lado en la segunda imagen ocurre algo similar, solo que ahora la aproximación es más cercana, la VM mejora los tiempos, y ahora es muy poca la diferencia contra la PC
+
+De la misma manera que en la actividad pasada, podemos descargar las imágenes generadas para comprobar que el programa se ejecutó correctamente:
+
+
+
+GIFs:
+
+https://media.giphy.com/media/HpqCZjwll4Xv1OUuW3/giphy.gif
+
+https://media.giphy.com/media/n8Y9zenyuDvsHEq9ou/giphy.gif
+
+![dogs](https://user-images.githubusercontent.com/100607631/199837203-f8cb9a83-857d-41cc-be49-c0257434d490.gif)
+
+
+## Conclusiones
+
+Durante la mayoría de las actividades mi computadora demostró ser bastante mejor en el rendimiento en cuanto a los tiempos a comparación de cómo lo fue en la VM. Se esperaba que fuera el caso completamente contrario, y aunque hay factores que influyen, al final, observamos que al tener programas paralelizados, no se garantizaba un mejor rendimiento. Creo que fue una buena manera en que pudimos comparar en 2 diferentes máquinas y analizar el comportamiento de distintas funciones y programas.
+
+
 
