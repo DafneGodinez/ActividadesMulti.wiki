@@ -109,7 +109,7 @@ Gráficas:
 
 ![imagen](https://user-images.githubusercontent.com/100607631/203184346-57704e40-42f2-41fa-a674-eb7c72b3f8f2.png)
 
-En las siguientes gráficas se observa el comportamiento de la PC y de la VM, podemos observar que la VM tuvo una menor variación en los tiempos, por otra parte, en la PC se observa un poco más como fluctúa la gŕafica.
+En las siguientes gráficas se observa el comportamiento de la PC y de la VM, podemos observar que la VM tuvo una menor variación en los tiempos, por otra parte, en la PC se observa un poco más como fluctúan los valores.
 ## ACTIVIDAD 1.5 
 
 Actividad en computadora: 
