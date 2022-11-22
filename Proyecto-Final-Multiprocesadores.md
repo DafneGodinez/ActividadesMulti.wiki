@@ -103,8 +103,13 @@ Comparación de aleatoriedad en el primer hilo que atiende:
 
 Usando el programa del área bajo la curva, determinar el número de threads óptimo para el cálculo de la solución con el mayor número de puntos que permita la arquitectura de su procesador. Mostrar una gráfica que permita observar cómo determinó su resultado y la selección de número de threads en cada prueba. 
 
+![imagen](https://user-images.githubusercontent.com/100607631/203184075-1ba9ff37-7ec8-4e71-9d58-577b82b087d7.png)
 
+Gráficas:
 
+![imagen](https://user-images.githubusercontent.com/100607631/203184346-57704e40-42f2-41fa-a674-eb7c72b3f8f2.png)
+
+En las siguientes gráficas se observa el comportamiento de la PC y de la VM, podemos observar que la VM tuvo una menor variación en los tiempos, por otra parte, en la PC se observa un poco más como fluctúa la gŕafica.
 ## ACTIVIDAD 1.5 
 
 Actividad en computadora: 
