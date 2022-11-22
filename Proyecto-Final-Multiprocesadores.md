@@ -152,14 +152,65 @@ Para este segundo caso, en el disco duro fue más rápido que en la memoria cach
 
 La operación más rápida en la PC fue la exponencial, y la más lenta fue la de la función cotangente. Por otro lado vemos que en la VM se comportan de manera inversa, la exponencial es la más lenta y la de la función cotangente la más rápida.
 
-## ACTIVIDAD 2.1 
+## ACTIVIDAD 2.1
 
-Actividad en computadora: 
+### Objetivo 
 
-Actividad en el servidor en la nube:
+Desarrollar un programa que a través de threads permite cambiar una imagen de color en escala de grises además de a)invertir con respecto a la horizontal y b) vertical de la imagen.
+
+Para las pruebas tanto en la PC como en la VM, se usaron 20 threads
+
+A continuación se presenta una tabla comparando los tiempos que cada programa se tomó en la PC y en la VM
+
+En la PC:
+
+![imagen](https://user-images.githubusercontent.com/100607631/203274693-c3ea658d-cffb-4201-b382-128172ef3844.png)
+
+Se generaron las imágenes de cada prueba
+
+En la VM:
+
+![imagen](https://user-images.githubusercontent.com/100607631/203270723-f8129619-8646-4d99-aad0-78e0586c7844.png)
+
+Podemos ver que los archivos se generaron
+
+Con el botón de descarga podemos descargar los archivos que se generaron, colocamos la ruta absoluta y el archivo se descarga
+
+![imagen](https://user-images.githubusercontent.com/100607631/203271159-a9002a80-dace-464d-ad55-617e103f59f0.png)
+
+![imagen](https://user-images.githubusercontent.com/100607631/203271507-06e63fcf-31f0-42d0-8b94-d8f4290545c1.png)
+
+![imagen](https://user-images.githubusercontent.com/100607631/203271811-32653cc0-60e2-4eda-8e71-05b26174180d.png)
+
+Y comprobamos que efectivamente las imágenes se generaron correctamente
+
+![imagen](https://user-images.githubusercontent.com/100607631/203272086-01040686-5cde-4ff9-be16-ca42729d452d.png)
+
+![imagen](https://user-images.githubusercontent.com/100607631/203273294-4672214c-27c2-42aa-bbff-ad90174094a3.png)
+
+![imagen](https://user-images.githubusercontent.com/100607631/203273970-b3ea763b-d0a4-4efb-9119-ada285040567.png)
+
+De esta manera podemos ir revisando uno a uno los archivos 
 
 ## ACTIVIDAD 2.2 
 
-Actividad en computadora: 
+En la PC:
 
-Actividad en el servidor en la nube:
+![imagen](https://user-images.githubusercontent.com/100607631/203288938-9549b800-1461-422f-9d29-1b430a7947e2.png)
+
+Podemos observar que los archivos .bmp con el efecto de desenfoque y la rotación, fueron generados para las 2 imágenes probadas
+
+En la VM: 
+
+![imagen](https://user-images.githubusercontent.com/100607631/203288587-d9c25919-8248-44a1-8114-e93df94f7f34.png)
+
+Se puede observar que también se generaron los archivos .bmp de cada imagen de ejemplo 
+
+A continuación se muestra la tabla que compara los tiempos de ejecución en 2 imágenes, tanto en la PC como en la VM 
+
+![imagen](https://user-images.githubusercontent.com/100607631/203289380-8efff710-e80c-41b5-a8b2-2cdb1589b9de.png)
+
+En la primera imagen podemos observar que la PC tiene mejores tiempo de ejecución que la VM, por poco, pero se observa una diferencia consoderable. 
+
+Por otro lado en la segunda imagen ocurre algo similar, solo que ahora la aproximación es más cercana, la VM mejora los tiempos, y ahora es muy poca la diferencia contra la PC
+
