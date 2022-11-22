@@ -11,7 +11,7 @@ En el servidor creado desarrolle todas las actividades que se realizaron durante
 1. Crear una cuenta en _Google Cloud_ en mi caso utilicé la del Tec  
 2. Llenar el formulario con los datos que pide, como el país, aceptar los términos y condiciones, tipo de cuenta, nombre y dirección, y el tipo de pago registrando una tarjeta de crédito/débito 
 3. Después creamos una nueva instancia de VM, seleccionamos las características que le queramos dar a nuestra VM 
-- Para mi caso, la máquina tiene el SO Centos8 y tiene 20 GB de disco de arranque
+- Para mi caso, la máquina tiene el SO Centos8, tiene 20 GB de disco de arranque, 4 GB de RAM y 2 núcleos
 4. Para poder acceder a la máquina virtual tenemos que hacerlo a través de SSH, como se muestra en la imagen:
 
 ![imagen](https://user-images.githubusercontent.com/100607631/201408130-ec177392-4fcd-43be-9966-ca6b16b04b35.png)
