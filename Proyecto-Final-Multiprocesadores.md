@@ -110,6 +110,9 @@ Gráficas:
 ![imagen](https://user-images.githubusercontent.com/100607631/203184346-57704e40-42f2-41fa-a674-eb7c72b3f8f2.png)
 
 En las siguientes gráficas se observa el comportamiento de la PC y de la VM, podemos observar que la VM tuvo una menor variación en los tiempos, por otra parte, en la PC se observa un poco más como fluctúan los valores.
+
+En la PC el número de threads con el que hace menos tiempo, es decir, el número óptimo, es de 200, y del lado de la VM de 230
+ 
 ## ACTIVIDAD 1.5 
 
 
@@ -123,7 +126,31 @@ Desarrollar los programas necesarios para medir:
 
 - La operación matemática(exponencial, potencia, trigonométrica, etc.) más lenta en comparación con la suma.
 
+Para todos los programas y pruebas, el número de threads usado fue de 6
 
+La siguiente tabla muestra los tiempos de ejecución comparando mi computadora con la VM en la nube
+
+![imagen](https://user-images.githubusercontent.com/100607631/203255049-b54f42fa-58cd-42ec-82e2-cb3da4b44887.png)
+
+Al comparar los tiempos entre la memorias y las computadoras tenemos que:
+
+### RAM VS CACHÉ
+
+![imagen](https://user-images.githubusercontent.com/100607631/203263408-357ed33e-714a-45d8-9f2a-e74f4f20b662.png)
+
+La memoria RAM es más rápida en ambos casos, y entre la PC y la VM, es más rápida la VM
+
+### DISCO DURO VS CACHÉ
+
+![imagen](https://user-images.githubusercontent.com/100607631/203263502-811e6117-dabf-4dff-aa2a-196cdb0580b2.png)
+
+Para este segundo caso, en el disco duro fue más rápido que en la memoria caché, y la VM sigue siendo la más rápida
+
+### Operación más rápida 
+
+![imagen](https://user-images.githubusercontent.com/100607631/203262671-3836a691-132f-44de-ba6d-6e4f4f1e75c8.png)
+
+La operación más rápida en la PC fue la exponencial, y la más lenta fue la de la función cotangente. Por otro lado vemos que en la VM se comportan de manera inversa, la exponencial es la más lenta y la de la función cotangente la más rápida.
 
 ## ACTIVIDAD 2.1 
 
