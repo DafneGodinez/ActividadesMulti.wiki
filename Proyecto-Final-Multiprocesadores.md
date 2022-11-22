@@ -112,9 +112,18 @@ Gráficas:
 En las siguientes gráficas se observa el comportamiento de la PC y de la VM, podemos observar que la VM tuvo una menor variación en los tiempos, por otra parte, en la PC se observa un poco más como fluctúan los valores.
 ## ACTIVIDAD 1.5 
 
-Actividad en computadora: 
 
-Actividad en el servidor en la nube:
+### Objetivo 
+
+Desarrollar los programas necesarios para medir:
+
+- Velocidad de lecto-escritura de la memoria RAM de su equipo mediante threads en comparación con la cache
+
+- Velocidad de lecto-escritura del disco duro de su equipo mediante threads en comparación con la cache
+
+- La operación matemática(exponencial, potencia, trigonométrica, etc.) más lenta en comparación con la suma.
+
+
 
 ## ACTIVIDAD 2.1 
 
