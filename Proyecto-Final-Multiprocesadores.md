@@ -222,7 +222,9 @@ Por otro lado en la segunda imagen ocurre algo similar, solo que ahora la aproxi
 
 De la misma manera que en la actividad pasada, podemos descargar las imágenes generadas para comprobar que el programa se ejecutó correctamente:
 
+![imagen](https://user-images.githubusercontent.com/100607631/203295688-8d9e0ace-c023-4ab7-b8f3-159829bf3c6f.png)
 
+![imagen](https://user-images.githubusercontent.com/100607631/203296317-21422484-92f1-46d9-87a0-81cfbf81685d.png)
 
 GIFs:
 
